@@ -1,11 +1,16 @@
 # Classification CNN Fruits
 
-This project classifies fruit images into 4 classes:
+This repository implements fruit image classification using TensorFlow/Keras with two complementary approaches:
 
-- apple
-- banana
-- mixed
-- orange
+1. Custom CNN Baseline - A from-scratch CNN achieving ~90% test accuracy
+
+2. Transfer Learning - MobileNetV2 fine-tuned on fruit data, achieving 96.67% test accuracy
+
+The project demonstrates how transfer learning with pretrained ImageNet features outperforms custom training on small datasets (310 images). 
+
+It includes data augmentation, class imbalance handling, and detailed evaluation with confusion matrices and classification reports. 
+
+The mixed fruit class is identified as the most challenging, with 60% recall in the transfer-learning model.
 
 ## What I built
 
